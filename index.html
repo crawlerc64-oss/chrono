@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chrono — Watch Face Gallery</title>
+  <link rel="stylesheet" href="src/styles/main.css">
+  <link rel="stylesheet" href="src/styles/faces.css">
+  <link rel="stylesheet" href="src/styles/animations.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Chrono</h1>
+      <p class="subtitle">Interactive Watch Faces</p>
+      <button id="theme-toggle" aria-label="Toggle dark/light mode">◑</button>
+    </header>
+
+    <main>
+      <div id="watch-container">
+        <canvas id="watch-canvas" width="400" height="400"></canvas>
+        <div id="face-name" class="face-label"></div>
+      </div>
+    </main>
+
+    <nav id="face-picker">
+      <!-- Face thumbnails injected by JS -->
+    </nav>
+  </div>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

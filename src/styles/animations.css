@@ -1,0 +1,31 @@
+/* Animations & transitions */
+
+.face-entering {
+  animation: faceIn 300ms ease-out forwards;
+}
+
+.face-leaving {
+  animation: faceOut 200ms ease-in forwards;
+}
+
+@keyframes faceIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes faceOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}

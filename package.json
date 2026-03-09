@@ -1,0 +1,10 @@
+{
+  "name": "chrono",
+  "version": "0.1.0",
+  "description": "Interactive watch face gallery — real-time rendered watch faces",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
